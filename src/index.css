@@ -1,0 +1,398 @@
+/* ===== RESET DASAR ===== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  background: #f5f6fa;
+  color: #333;
+}
+
+/* ===== CONTAINER ===== */
+.container {
+  padding: 12px;
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+/* ===== INPUT ===== */
+input {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 8px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+}
+
+/* ===== BUTTON ===== */
+.btn {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: none;
+  background: #e0e0e0;
+  color: #333;
+  font-size: 14px;
+  margin-bottom: 6px;
+  cursor: pointer;
+  width: 100%;
+}
+
+.btn:active {
+  transform: scale(0.97);
+}
+
+.btn-primary {
+  background: #3f8cff;
+  color: white;
+}
+
+.btn-warning {
+  background: #ffb703;
+  color: #333;
+}
+
+.btn-success {
+  background: #2ec27e;
+  color: white;
+}
+
+.btn-add {
+  background: #4f46e5;
+  color: white;
+  font-weight: bold;
+}
+
+/* ===== BUTTON GROUP (SORT & FILTER) ===== */
+.container > div[style*="display: flex"] {
+  gap: 8px;
+}
+
+.container > div[style*="display: flex"] .btn {
+  flex: 1;
+}
+
+/* ===== CARD ===== */
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 12px;
+  margin-bottom: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* ===== WARNA BERDASARKAN JENIS ===== */
+.card.kering {
+  border-left: 6px solid #3f8cff;
+}
+
+.card.seterika {
+  border-left: 6px solid #ffb703;
+}
+
+/* ===== ISI CARD ===== */
+.card b {
+  display: block;
+  font-size: 16px;
+  margin-bottom: 4px;
+}
+
+.card div {
+  font-size: 14px;
+  margin-bottom: 2px;
+}
+
+/* ===== BADGE TELAT ===== */
+.card div[style*="TELAT"] {
+  font-weight: bold;
+}
+
+/* ===== BUTTON DALAM CARD ===== */
+.card .btn {
+  margin-top: 6px;
+}
+
+/* ===== EMPTY STATE ===== */
+p {
+  font-size: 14px;
+}
+/* ===============================
+   FORM PELANGGAN
+================================ */
+
+h3 {
+  margin: 10px 0 12px;
+  font-size: 18px;
+  text-align: center;
+}
+
+/* SELECT */
+select {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 8px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+  background: white;
+}
+
+/* LABEL RASA UX */
+input::placeholder {
+  color: #999;
+}
+
+/* INPUT FOCUS */
+input:focus,
+select:focus {
+  outline: none;
+  border-color: #3f8cff;
+  box-shadow: 0 0 0 2px rgba(63, 140, 255, 0.15);
+}
+
+/* JARAK ANTAR ELEMEN */
+.container > input,
+.container > select {
+  margin-bottom: 10px;
+}
+
+/* TOMBOL SIMPAN LEBIH MENONJOL */
+.container .btn-primary {
+  margin-top: 10px;
+  font-size: 15px;
+  padding: 12px;
+}
+
+/* TOMBOL KEMBALI */
+.container .btn:first-child {
+  margin-bottom: 6px;
+}
+
+/* MODE EDIT */
+h3::after {
+  content: "";
+  display: block;
+  width: 40px;
+  height: 3px;
+  background: #3f8cff;
+  margin: 6px auto 0;
+  border-radius: 2px;
+}
+
+/* RESPONSIVE LEBIH NYAMAN */
+@media (min-width: 480px) {
+  .container {
+    padding: 16px;
+  }
+}
+/* ===============================
+   DETAIL FOTO LAUNDRY
+================================ */
+
+/* WRAPPER FOTO */
+.container img {
+  width: 100%;
+  /* border-radius: 12px; */
+  object-fit: cover;
+  background: #eee;
+}
+
+/* KARTU FOTO */
+.container > div > div {
+  background: white;
+  padding: 10px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* TOMBOL HAPUS */
+.btn-danger {
+  background: #ef4444;
+  color: white;
+  margin-top: 6px;
+}
+
+/* TOMBOL AMBIL FOTO FIXED */
+.container .btn-primary:last-child {
+  position: sticky;
+  bottom: 10px;
+  width: 100%;
+  padding: 14px;
+  font-size: 16px;
+  z-index: 10;
+}
+
+/* JARAK FOTO */
+.container > div > div + div {
+  margin-top: 12px;
+}
+
+/* EMPTY STATE */
+.container p {
+  margin-top: 40px;
+}
+/* ===============================
+   HISTORY PAGE
+================================ */
+
+/* HISTORY CARD FEEL */
+.card {
+  position: relative;
+}
+
+/* HISTORY: BIKIN LEBIH TENANG */
+.card.kering {
+  background: #e8f1ff;
+}
+
+.card.seterika {
+  background: #fff9db;
+}
+
+/* TOMBOL KEMBALIKAN */
+.card .btn-warning {
+  background: #f59e0b;
+  color: white;
+}
+
+/* HISTORY HEADER BUTTON */
+.container > .btn:first-child {
+  margin-bottom: 8px;
+}
+
+/* SEARCH INPUT */
+.container input {
+  border-radius: 10px;
+}
+
+/* EMPTY STATE HISTORY */
+.container p {
+  margin-top: 40px;
+}
+
+/* HISTORY ACTION BUTTON GROUP */
+.card button {
+  margin-top: 6px;
+}
+/* ===============================
+   ANIMATIONS & TRANSITIONS
+================================ */
+
+/* CARD MASUK HALUS */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* TERAPKAN KE SEMUA CARD */
+.card {
+  animation: fadeUp 0.25s ease-out;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+/* HOVER / TAP CARD */
+.card:active {
+  transform: scale(0.98);
+}
+
+/* HOVER (DESKTOP) */
+@media (hover: hover) {
+  .card:hover {
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+  }
+}
+
+/* BUTTON FEEDBACK */
+.btn {
+  transition: transform 0.12s ease, opacity 0.12s ease;
+}
+
+.btn:active {
+  transform: scale(0.96);
+  opacity: 0.85;
+}
+
+/* PAGE TRANSITION */
+.container {
+  animation: fadePage 0.2s ease-in;
+}
+
+@keyframes fadePage {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* FOTO POP */
+.container img {
+  animation: fadeUp 0.2s ease-out;
+}
+/* TABEL */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 16px;
+}
+th,
+td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+th {
+  background-color: #f4f4f4;
+}
+
+/* Alternating row color for dashboard table: even rows get a subtle background */
+.table tbody tr:nth-child(even) {
+  background-color: #d8ecff;
+}
+
+/* Make table header stick to top when page or table scrolls */
+.table thead th,
+table thead th {
+  position: sticky;
+  top: 0;
+  background: #f4f4f4;
+  z-index: 10;
+}
+
+/* Floating back-to-top button */
+.back-to-top {
+  position: fixed;
+  right: 16px;
+  bottom: 20px;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #4f46e5;
+  color: #fff;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
+  cursor: pointer;
+  z-index: 10000;
+  font-size: 20px;
+}
+
+.back-to-top:hover {
+  transform: translateY(-3px);
+}
+
+.back-to-top:focus {
+  outline: 2px solid rgba(79, 70, 229, 0.25);
+}
